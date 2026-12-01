@@ -2,7 +2,7 @@
 
 ![About](./assets/about-life.svg?v=2)
 
-![Stack](./assets/stack.svg?v=2)
+![Stack](./assets/stack.svg?v=3)
 
 ![ID](./assets/id-dashboard.svg?v=2)
 
