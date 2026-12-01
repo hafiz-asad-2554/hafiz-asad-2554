@@ -1,39 +1,32 @@
-<h1 align="center">Hi 👋, I'm HAFIZ MUHAMMAD ASAD MUSTAFA</h1>
-<h3 align="center">A passionate developer from PAKISTAN</h3>
+![Intro](./assets/hero.svg?v=1)
 
+![About](./assets/about-life.svg?v=1)
 
-- 🔭 I’m pusruing BS in Computer Science at <strong>[Islamia University Of Bahawalpur](https://www.iub.edu.pk/).</strong>
+![Stack](./assets/stack.svg?v=1)
 
-<div style="display: flex; justify-content: space-between; align-items: center; padding: 20px;">
-- 🌱 I’m currently learning 
-  <ul><li>advanced Machine Learning techniques and system-level problem solving,</li><li> Data Structures & Algorithms, </li><li> Database Management Systems, </li><li> Operating Systems, </li><li> Computer Networks, </li><li> Software Engineering, </li><li> Object-Oriented Programming, </li><li> Artificial Intelligence, </li><li> Machine Learning, </li><li> Data Science, </li><li> Data Mining, </li><li> Probability & Statistics, </li><li> Computer Architecture, </li><li> Theory of Automata, </li><li> Web Engineering</li></ul>
-  
-  <img src="https://i.pinimg.com/originals/bd/4e/d3/bd4ed327189c2a56695beb91cd534570.gif" alt="Coding" style="max-width: 500px; height: auto;">
+![ID](./assets/id-dashboard.svg?v=1)
 
-</div>
+## Featured Projects
 
-- 👨‍💻 All of my projects are available at [\..........](\..........)
+| Project | What it does | Stack |
+|---|---|---|
+| **DACDE** — Decentralized Cyber Defense Autonomous Ecosystem *(Final Year Project)* | Autonomous cyber defence: Red-Team PPO reinforcement learning, Blue-Team GNN detection, Purple-Team orchestrator, logged on Hyperledger Fabric | Python, RL, GNN, Hyperledger Fabric |
+| **Smart Passive Face Recognition Attendance Ecosystem** | Walk in front of the camera and attendance is marked automatically, with an admin command-center dashboard per class/subject | Python, OpenCV, SQL |
+| **E-commerce Fraud Detection System** | ML pipeline that flags fraudulent e-commerce transactions | Python, Scikit-Learn, Data Science |
 
-- 📝 My Research articles on [https://www.researchgate.net/profile/Hafiz-Muhammad-Asad-Mustafa](https://www.researchgate.net/profile/Hafiz-Muhammad-Asad-Mustafa)
+> These projects are not yet pushed to public repositories — this table is their accurate public description.
 
-- 💬 Ask me about **Data Structures & Algorithms, DBMS, Machine Learning, Data Science, Backend Development, Python & SQL**
+## Publications
 
-- 📫 How to reach me **hafizasad2554@gmail.com**
+1. **Data-Centric AI** — *GRJNST*, Vol 3 Issue 04, pp. 284–313 — [DOI: 10.53762/grjnst.03.04.12](https://doi.org/10.53762/grjnst.03.04.12) *(first author)*
+2. **Industry 5.0** — *KJMR*, Vol 2 Issue 09, pp. 89–102 — [DOI: 10.71146/kjmr617](https://doi.org/10.71146/kjmr617)
+3. **Smart Supply Chain Revolution** — *Metallurgical and Materials Engineering*, Vol 31 (7), 2025, pp. 142–154
 
-- 📄 Know about my experiences [https://www.linkedin.com/in/hafiz-muhammad-asad-mustafa-40640a303/](https://www.linkedin.com/in/hafiz-muhammad-asad-mustafa-40640a303/)
+![Connect](./assets/connect.svg?v=1)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/hafiz muhammad asad mustafa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="hafiz muhammad asad mustafa" height="30" width="40" /></a>
-<a href="https://fb.com/hafiz muhammad asad mustafa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="hafiz muhammad asad mustafa" height="30" width="40" /></a>
-<a href="https://instagram.com/lensreflexes" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="lensreflexes" height="30" width="40" /></a>
-</p>
+### Connect with me
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original-wordmark.svg" alt="angularjs" width="40" height="40"/> </a> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://d3js.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/d3js/d3js-original.svg" alt="d3js" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://laravel.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain-wordmark.svg" alt="laravel" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://www.ruby-lang.org/en/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ruby/ruby-original.svg" alt="ruby" width="40" height="40"/> </a> <a href="https://lucene.apache.org/solr/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_solr/apache_solr-icon.svg" alt="solr" width="40" height="40"/> </a> <a href="https://developer.apple.com/swift/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="swift" width="40" height="40"/> </a> </p>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=hafiz-asad-2554&show_icons=true&locale=en&layout=compact" alt="hafiz-asad-2554" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=hafiz-asad-2554&show_icons=true&locale=en" alt="hafiz-asad-2554" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=hafiz-asad-2554&" alt="hafiz-asad-2554" /></p>
+- LinkedIn: https://www.linkedin.com/in/hafiz-muhammad-asad-mustafa-40640a303/
+- GitHub: https://github.com/hafiz-asad-2554
+- Email: hafizasad2554@gmail.com
+- ResearchGate: https://www.researchgate.net/profile/Hafiz-Muhammad-Asad-Mustafa
